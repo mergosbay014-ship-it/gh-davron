@@ -3,232 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AVTOSHOP | Zamonaviy Avtomobillar Do'koni</title>
+    <title>AI & Kiberxavfsizlik | Zamonaviy Platforma</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav>
-        <a href="#" class="logo">AVTO<span>SHOP</span></a>
-        <ul class="nav-links">
-            <li><a href="#asosiy">Asosiy</a></li>
-            <li><a href="#katalog">Avtomobillar</a></li>
-            <li><a href="#afzalliklar">Afzalliklar</a></li>
-            <li><a href="#aloqa">Aloqa</a></li>
-        </ul>
-        <a href="#aloqa" class="nav-btn">Buyurtma berish</a>
-    </nav>
+    <header class="navbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">AI</span>
+            <span class="brand-text">Sun'iy Intellekt</span>
+        </a>
 
-    <section class="hero" id="asosiy">
-        <h1>Orzuingizdagi avtomobilni bugunoq xarid qiling</h1>
-        <p>Eng so'nggi rusumdagi yangi va probegli avtomobillar kafolatlangan narxlarda va qulay kredit shartlari asosida.</p>
-        <div class="hero-btns">
-            <a href="#katalog" class="btn-primary">Katalogni ko'rish</a>
-            <a href="#aloqa" class="btn-secondary">Maslahat olish</a>
+        <nav class="nav-menu">
+            <a href="#asosiy">Bosh sahifa</a>
+            <a href="#haqida">Biz haqimizda</a>
+            <a href="#xizmatlar">Xizmatlar</a>
+            <a href="#blog">Blog</a>
+            <a href="#aloqa">Aloqa</a>
+        </nav>
+
+        <a href="#aloqa" class="signin-btn">Kirish</a>
+    </header>
+
+    <main class="hero" id="asosiy">
+        <div class="hero-content">
+            <span class="eyebrow">YANGI AVLOD PLATFORMASI</span>
+            <h1>Sun'iy intellekt &amp; Kiberxavfsizlik</h1>
+            <p>
+                Zamonaviy tizimlarni himoyalash, aqlli tahlillar va avtomatlashtirilgan yechimlar uchun ishonchli texnologik platforma. Ma'lumotlaringiz xavfsizligi va tezligi bir joyda.
+            </p>
+            <div class="hero-actions">
+                <a href="#xizmatlar" class="btn-main">Boshlash</a>
+                <a href="#haqida" class="btn-ghost">
+                    <span class="play-triangle">▶</span>
+                    Videoni ko'rish
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="rocket-stage">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+
+                <div class="holo-screen">
+                    <div class="holo-bar w-80"></div>
+                    <div class="holo-bar w-55"></div>
+                    <div class="holo-grid">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="operator">
+                    <div class="op-head"></div>
+                    <div class="op-torso"></div>
+                    <div class="op-arm"></div>
+                    <div class="op-leg-left"></div>
+                    <div class="op-leg-right"></div>
+                </div>
+
+                <div class="rocket">
+                    <div class="rocket-nose"></div>
+                    <div class="rocket-body">
+                        <div class="rocket-window"></div>
+                    </div>
+                    <div class="rocket-fin left-fin"></div>
+                    <div class="rocket-fin right-fin"></div>
+                    <div class="rocket-flame"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="partners" id="haqida">
+        <div class="partner-item">
+            <span class="partner-mark mark-hex">◈</span>
+            <span class="partner-name">Logoipsum</span>
+        </div>
+        <div class="partner-item">
+            <span class="partner-mark mark-star">✺</span>
+            <span class="partner-name">Logo Ipsum</span>
+        </div>
+        <div class="partner-item">
+            <span class="partner-mark mark-wave">◔</span>
+            <span class="partner-name">logoipsum</span>
+        </div>
+        <div class="partner-item">
+            <span class="partner-mark mark-tri">▲</span>
+            <span class="partner-name">logoipsum®</span>
         </div>
     </section>
 
-    <section class="catalog" id="katalog">
-        <div class="section-title">
-            <h2>Sotuvdagi Avtomobillar</h2>
-            <p>O'zingizga mos keladigan eng yaxshi modelni tanlang</p>
+    <section class="cards-section" id="xizmatlar">
+        <div class="section-head">
+            <h2>Asosiy Yo'nalishlar</h2>
+            <p>Biznes va raqamli infratuzilma uchun tayyor yechimlar</p>
         </div>
 
-        <div class="cars-grid">
-            <div class="car-card">
-                <div class="car-img">
-                    <span class="badge">Yangi</span>
-                    <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=800&q=80" alt="BMW M4 Competition">
+        <div class="cards-grid">
+            <article class="info-card">
+                <div class="card-top">
+                    <span class="card-badge">01</span>
+                    <span class="card-tag">AI Tizim</span>
                 </div>
-                <div class="car-info">
-                    <h3 class="car-title">BMW M4 Competition</h3>
-                    <div class="car-specs">
-                        <span>2024 yil</span>
-                        <span>Avtomat</span>
-                        <span>Benzin</span>
-                    </div>
-                    <div class="car-bottom">
-                        <span class="price">$85,000</span>
-                        <a href="#aloqa" class="buy-btn">Sotib olish</a>
-                    </div>
+                <h3>Aqlli Tahlil Moduli</h3>
+                <p>Katta hajmdagi ma'lumotlarni real vaqtda tahlil qilib, aniq bashorat va tavsiyalar beruvchi model.</p>
+                <div class="card-footer">
+                    <span class="price">Oyiga $149</span>
+                    <a href="#aloqa" class="card-link">Batafsil →</a>
                 </div>
-            </div>
+            </article>
 
-            <div class="car-card">
-                <div class="car-img">
-                    <span class="badge">Yangi</span>
-                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80" alt="Mercedes-Benz AMG GT">
+            <article class="info-card">
+                <div class="card-top">
+                    <span class="card-badge">02</span>
+                    <span class="card-tag">Himoya</span>
                 </div>
-                <div class="car-info">
-                    <h3 class="car-title">Mercedes-Benz AMG GT</h3>
-                    <div class="car-specs">
-                        <span>2025 yil</span>
-                        <span>Avtomat</span>
-                        <span>Benzin</span>
-                    </div>
-                    <div class="car-bottom">
-                        <span class="price">$112,000</span>
-                        <a href="#aloqa" class="buy-btn">Sotib olish</a>
-                    </div>
+                <h3>Kiberxavfsizlik Qalqoni</h3>
+                <p>Serverlar, veb-ilovalar va tarmoqlarni hujumlardan 24/7 kuzatib boruvchi ko'p bosqichli mudofaa.</p>
+                <div class="card-footer">
+                    <span class="price">Oyiga $199</span>
+                    <a href="#aloqa" class="card-link">Batafsil →</a>
                 </div>
-            </div>
+            </article>
 
-            <div class="car-card">
-                <div class="car-img">
-                    <span class="badge used">Probeg: 15,000 km</span>
-                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80" alt="Audi RS7 Sportback">
+            <article class="info-card">
+                <div class="card-top">
+                    <span class="card-badge">03</span>
+                    <span class="card-tag">Avtomatlashtirish</span>
                 </div>
-                <div class="car-info">
-                    <h3 class="car-title">Audi RS7 Sportback</h3>
-                    <div class="car-specs">
-                        <span>2023 yil</span>
-                        <span>Avtomat</span>
-                        <span>Benzin</span>
-                    </div>
-                    <div class="car-bottom">
-                        <span class="price">$78,500</span>
-                        <a href="#aloqa" class="buy-btn">Sotib olish</a>
-                    </div>
+                <h3>Bulutli Nazorat Markazi</h3>
+                <p>Barcha jarayonlarni yagona boshqaruv panelida birlashtiruvchi tezkor va barqaror infratuzilma.</p>
+                <div class="card-footer">
+                    <span class="price">Oyiga $249</span>
+                    <a href="#aloqa" class="card-link">Batafsil →</a>
                 </div>
-            </div>
-
-            <div class="car-card">
-                <div class="car-img">
-                    <span class="badge">Elektromobil</span>
-                    <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80" alt="Tesla Model S Plaid">
-                </div>
-                <div class="car-info">
-                    <h3 class="car-title">Tesla Model S Plaid</h3>
-                    <div class="car-specs">
-                        <span>2025 yil</span>
-                        <span>Avtomat</span>
-                        <span>Elektr</span>
-                    </div>
-                    <div class="car-bottom">
-                        <span class="price">$92,000</span>
-                        <a href="#aloqa" class="buy-btn">Sotib olish</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="car-card">
-                <div class="car-img">
-                    <span class="badge">Yangi</span>
-                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Porsche 911 Carrera">
-                </div>
-                <div class="car-info">
-                    <h3 class="car-title">Porsche 911 Carrera</h3>
-                    <div class="car-specs">
-                        <span>2024 yil</span>
-                        <span>Avtomat</span>
-                        <span>Benzin</span>
-                    </div>
-                    <div class="car-bottom">
-                        <span class="price">$125,000</span>
-                        <a href="#aloqa" class="buy-btn">Sotib olish</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="car-card">
-                <div class="car-img">
-                    <span class="badge used">Probeg: 28,000 km</span>
-                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="Toyota Land Cruiser 300">
-                </div>
-                <div class="car-info">
-                    <h3 class="car-title">Toyota Land Cruiser 300</h3>
-                    <div class="car-specs">
-                        <span>2023 yil</span>
-                        <span>Avtomat</span>
-                        <span>Benzin</span>
-                    </div>
-                    <div class="car-bottom">
-                        <span class="price">$89,000</span>
-                        <a href="#aloqa" class="buy-btn">Sotib olish</a>
-                    </div>
-                </div>
-            </div>
+            </article>
         </div>
     </section>
 
-    <section class="features" id="afzalliklar">
-        <div class="feature-box">
-            <h3>3 Yillik Rasmiy Kafolat</h3>
-            <p>Barcha yangi avtomobillarimizga rasmiy servis markazidan to'liq kafolat taqdim etiladi.</p>
-        </div>
-        <div class="feature-box">
-            <h3>Qulay Avtokredit</h3>
-            <p>Boshlang'ich 20% to'lov evaziga 1 yildan 5 yilgacha muddatga tez va oson rasmiylashtirish.</p>
-        </div>
-        <div class="feature-box">
-            <h3>Trade-In Xizmati</h3>
-            <p>Eski avtomobilingizni bizga topshiring va farqini to'lab yangi avtomobil egasiga aylaning.</p>
-        </div>
-    </section>
+    <footer class="site-footer" id="aloqa">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="brand">
+                    <span class="brand-icon">AI</span>
+                    <span class="brand-text">Sun'iy Intellekt</span>
+                </a>
+                <p>Xavfsiz raqamli kelajak va aqlli texnologiyalar markazi.</p>
+            </div>
 
-    <section class="contact" id="aloqa">
-        <div class="section-title">
-            <h2>Ariza Qoldiring</h2>
-            <p>Mutaxassislarimiz siz bilan 15 daqiqa ichida bog'lanishadi</p>
-        </div>
-
-        <div class="contact-container">
-            <form>
-                <div class="form-group">
-                    <label>Ismingiz</label>
-                    <input type="text" placeholder="Ismingizni kiriting" required>
-                </div>
-                <div class="form-group">
-                    <label>Telefon raqamingiz</label>
-                    <input type="tel" placeholder="+998 90 123 45 67" required>
-                </div>
-                <div class="form-group">
-                    <label>Tanlangan avtomobil</label>
-                    <select>
-                        <option>BMW M4 Competition - $85,000</option>
-                        <option>Mercedes-Benz AMG GT - $112,000</option>
-                        <option>Audi RS7 Sportback - $78,500</option>
-                        <option>Tesla Model S Plaid - $92,000</option>
-                        <option>Porsche 911 Carrera - $125,000</option>
-                        <option>Toyota Land Cruiser 300 - $89,000</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label>Qo'shimcha izoh</label>
-                    <textarea rows="4" placeholder="Savollaringiz bo'lsa yozib qoldiring..."></textarea>
-                </div>
-                <button type="submit" class="submit-btn">So'rov yuborish</button>
-            </form>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-grid">
             <div class="footer-col">
-                <h4>AVTOSHOP</h4>
-                <p>O'zbekistondagi ishonchli va zamonaviy avtomobillar savdo markazi. Sifat va ishonch birinchi o'rinda.</p>
+                <h4>Sahifalar</h4>
+                <a href="#asosiy">Bosh sahifa</a>
+                <a href="#haqida">Biz haqimizda</a>
+                <a href="#xizmatlar">Xizmatlar</a>
+                <a href="#blog">Blog</a>
             </div>
+
             <div class="footer-col">
-                <h4>Tezkor havolalar</h4>
-                <ul>
-                    <li><a href="#asosiy">Asosiy sahifa</a></li>
-                    <li><a href="#katalog">Avtomobillar katalogi</a></li>
-                    <li><a href="#afzalliklar">Bizning afzalliklar</a></li>
-                    <li><a href="#aloqa">Bog'lanish</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Aloqa ma'lumotlari</h4>
-                <ul>
-                    <li>Manzil: Toshkent sh., Amir Temur ko'chasi, 108</li>
-                    <li>Telefon: +998 (71) 200-00-00</li>
-                    <li>Email: info@avtoshop.uz</li>
-                    <li>Ish vaqti: 09:00 - 20:00</li>
-                </ul>
+                <h4>Bog'lanish</h4>
+                <span>Toshkent sh., IT Park</span>
+                <span>+998 71 200 45 67</span>
+                <span>info@aisecurity.uz</span>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 AVTOSHOP. Barcha huquqlar himoyalangan.</p>
+        <div class="footer-copy">
+            &copy; 2026 Sun'iy Intellekt &amp; Kiberxavfsizlik. Barcha huquqlar himoyalangan.
         </div>
     </footer>
 
